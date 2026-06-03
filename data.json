@@ -1,0 +1,10 @@
+{
+  "categories": [
+    { "key": "underweight", "name": "Недостаток веса", "range": "< 18.5", "color": "#3b82f6" },
+    { "key": "normal", "name": "Норма", "range": "18.5 – 24.9", "color": "#22c55e" },
+    { "key": "overweight", "name": "Избыточный вес", "range": "25.0 – 29.9", "color": "#eab308" },
+    { "key": "obese1", "name": "Ожирение I", "range": "30.0 – 34.9", "color": "#f97316" },
+    { "key": "obese2", "name": "Ожирение II", "range": "35.0 – 39.9", "color": "#ef4444" },
+    { "key": "obese3", "name": "Ожирение III", "range": "≥ 40.0", "color": "#b91c1c" }
+  ]
+}

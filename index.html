@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Калькулятор ИМТ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Калькулятор ИМТ</h1>
+    </div>
+
+    <div class="form-row">
+      <div class="field">
+        <label>Вес (кг)</label>
+        <input type="number" id="weightInput" placeholder="70" step="any" min="1" value="70">
+      </div>
+      <div class="field">
+        <label>Рост (см)</label>
+        <input type="number" id="heightInput" placeholder="170" step="any" min="1" value="170">
+      </div>
+    </div>
+    <button id="calcBtn"><span></span> Рассчитать ИМТ</button>
+
+    <div class="result-panel">
+      <span class="bmi-number" id="bmiDisplay"></span>
+      <span class="bmi-category" id="categoryDisplay">введите вес и Рост</span>
+    </div>
+
+    <div class="table-wrapper">
+      <table id="bmiTable">
+        <thead>
+          <tr><th>Категория</th><th>ИМТ</th></tr>
+        </thead>
+        <tbody>
+          <tr data-cat="underweight"><td><span class="status-dot" style="background:#3b82f6;"></span>Недостаток веса</td><td>&lt; 18.5</td></tr>
+          <tr data-cat="normal"><td><span class="status-dot" style="background:#22c55e;"></span>Норма</td><td>18.5 – 24.9</td></tr>
+          <tr data-cat="overweight"><td><span class="status-dot" style="background:#eab308;"></span>Избыточный вес</td><td>25.0 – 29.9</td></tr>
+          <tr data-cat="obese1"><td><span class="status-dot" style="background:#f97316;"></span>Ожирение I</td><td>30.0 – 34.9</td></tr>
+          <tr data-cat="obese2"><td><span class="status-dot" style="background:#ef4444;"></span>Ожирение II</td><td>35.0 – 39.9</td></tr>
+          <tr data-cat="obese3"><td><span class="status-dot" style="background:#b91c1c;"></span>Ожирение III</td><td>≥ 40.0</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="history-section">
+      <div class="history-top">
+        <h3>Недавние запросы</h3>
+        <button class="clear-btn" id="clearHistoryBtn">Очистить</button>
+      </div>
+      <div class="history-list" id="historyContainer">
+        <div class="empty-history">введите вес и рост чтобы появилась история</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.json"></script>
+  <script src="script.js"></script>
+</body>
+</html>
